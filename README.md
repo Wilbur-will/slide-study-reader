@@ -4,6 +4,8 @@
 
 [在线打开阅读器](https://wilbur-will.github.io/slide-study-reader/) · [竖版推广封面](media/study-reader-cover.png)
 
+[![课页期末复习阅读器的双栏阅读界面](public/reader-social.png)](https://wilbur-will.github.io/slide-study-reader/)
+
 ### 怎么用
 
 1. 打开网站即可翻阅四页原创模电示例。第 4 页可以调节增益，对照波形与输出门槛。
